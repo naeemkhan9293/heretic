@@ -3,6 +3,9 @@
 
 # ruff: noqa: E402
 
+import utils.http_session
+import utils.transport
+import utils.session
 import sys
 
 # Ensure standard output/error use UTF-8 instead of system default charmap (e.g. cp1252 on Windows).
